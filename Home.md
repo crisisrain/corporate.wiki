@@ -32,6 +32,24 @@
 - terraform
 - firebase
 
+### コミュニケーション
+
+- slack
+- discord
+
+### バージョン管理
+
+- GitHub
+
+### ci/cd
+
+- cloud deploy
+- GitHub actions
+
+### テスト管理
+
+- カンガルー
+
 ### その他
 
 - wordpress
