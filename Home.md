@@ -11,6 +11,12 @@
 
 ### web
 
+#### frontend
+
+- nuxt.js
+
+#### backend
+
 - Rails
 
 ### モバイルアプリ
