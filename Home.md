@@ -3,7 +3,8 @@
 ## 目次
 
 - 使用技術
-- 開発パターン
+- 開発の流れ
+- 開発のパターン
 - ci/cd
 - 開発実績
 
@@ -28,8 +29,17 @@
 - GCP
 - - GKE
 - docker
+- terraform
+- firebase
 
-## 開発パターン
+### その他
+
+- wordpress
+- google app script
+
+## 開発の流れ
+
+## 開発のパターン
 
 ## ci/cd
 
