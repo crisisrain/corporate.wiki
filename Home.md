@@ -39,7 +39,7 @@
 ### ci/cd
 
 - cloud deploy
-- GitHub actions
+- GitHub Actions
 
 ### テスト管理
 
