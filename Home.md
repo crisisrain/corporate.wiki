@@ -52,6 +52,25 @@
 
 ## 開発の流れ
 
+### ストーリー
+
+```
+# Serviceという名前のプロジェクトを立ち上げる
+```
+
+### slack ルール
+
+1. 本体のslackに prj-service を作成する
+1. 監視用のslackに prj-service を作成する
+
+### レポジトリ ルール
+
+```
+Service-backend # バックエンドのプロジェクトを置く
+Service-frontend # フロントエンドのプロジェクトを置く
+Service-infrastructure # gcp周りの設定ファイルなどを置く
+```
+
 ## 開発のパターン
 
 ## ci/cd
